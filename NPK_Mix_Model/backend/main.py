@@ -5,6 +5,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .science import DOA_URL, SCHEDULE, DoseRequest, calculate, demo_request
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="NutrientOS | Chilli Liquid NPK Research API",
     version="1.0.0",
