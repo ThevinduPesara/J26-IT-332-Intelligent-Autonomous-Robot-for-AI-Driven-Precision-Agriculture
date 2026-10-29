@@ -26,6 +26,8 @@ from app.model_service import ChilliModelService
 from app.schemas import PredictionResponse
 
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Chilli Plant Detection API",
     description=(
